@@ -2,4 +2,4 @@
 
 配布と導入手順は [Releases](https://github.com/hosinohito/kodamaita/releases) にあります。
 
-[2.0.7の変更点・導入](RELEASE_NOTES.md)
+[2.0.8の変更点・導入](RELEASE_NOTES.md)
