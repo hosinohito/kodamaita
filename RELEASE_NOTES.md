@@ -1,4 +1,4 @@
-# こだま板（β）2.0.11
+# こだま板（β）2.0.12
 
 こだま板は、参加端末の保管ノード同士で投稿を受け渡す掲示板です。
 
@@ -6,20 +6,21 @@
 
 責任をもって自由に投稿し、特定思想による弾圧を可能な限り排除するSNSです。通常のSNSはユーザーが増えるほど不安定になりますが、こだま板はユーザーのサーバー運用によってより安定したシステムになります。外部から投稿を受け付ける保管ノード（サーバー）を運用すると、自己紹介の公開と固定ハンドルネームの利用ができます。
 
-## 2.0.11の変更点
+## 2.0.12の変更点
 
-- 接続コードを短縮しました。IPv4は60文字、IPv6は76文字です。旧形式の接続コードも入力できます。
+- 投稿時のコテハンを保存し、後から変更・解除しても投稿のコテハンが変わらないようにしました。
+- 名前やIDを押すと、受信済みの最新版の自己紹介を表示します。自己紹介の改訂履歴は通常の投稿と同じように保管・同期します。非公開にしても既に配布された履歴は消去されません。
 
-新しい接続コードを受け取った端末でも2.0.11以降を使用してください。
+新しい形式の投稿・自己紹介を利用するには、クライアントと保管ノードを2.0.12以降に更新してください。
 
 ## インストールと起動
 
 | OS | ダウンロードするファイル | 起動手順 |
 | --- | --- | --- |
-| Windows 10/11 x64 | `Kodamaita-2.0.11-win-x64.zip` | [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) の Windows x64 を入れ、ZIPを展開して `Kodamaita.exe` を開く。 |
-| Android ARM64（Android 6以降） | `Kodamaita-2.0.11-android-arm64.apk` | APKをダウンロードして開く。端末に求められた場合は、開いたブラウザーまたはファイルアプリに「この提供元を許可」を設定してインストールする。更新は既存アプリを削除せず上書きする。 |
-| macOS（Appleシリコン／Intel） | `Kodamaita-2.0.11-osx-arm64.zip`（Appleシリコン）または `Kodamaita-2.0.11-osx-x64.zip`（Intel） | CPUに合う [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) を導入し、ZIPを展開。ターミナルで展開先に移動し `dotnet Kodamaita.Desktop.dll`。署名・公証済みのアプリではありません。 |
-| Linux x64／ARM64 | `Kodamaita-2.0.11-linux-x64.zip` または `Kodamaita-2.0.11-linux-arm64.zip` | グラフィカルなデスクトップ環境で、CPUに合う [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) とディストリビューションのX11（WaylandではXWayland）・Fontconfigとデスクトップ用フォントを入れる。ZIPを展開し、展開先で `sh start-kodamaita.sh`。 |
+| Windows 10/11 x64 | `Kodamaita-2.0.12-win-x64.zip` | [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) の Windows x64 を入れ、ZIPを展開して `Kodamaita.exe` を開く。 |
+| Android ARM64（Android 6以降） | `Kodamaita-2.0.12-android-arm64.apk` | APKをダウンロードして開く。端末に求められた場合は、開いたブラウザーまたはファイルアプリに「この提供元を許可」を設定してインストールする。更新は既存アプリを削除せず上書きする。 |
+| macOS（Appleシリコン／Intel） | `Kodamaita-2.0.12-osx-arm64.zip`（Appleシリコン）または `Kodamaita-2.0.12-osx-x64.zip`（Intel） | CPUに合う [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) を導入し、ZIPを展開。ターミナルで展開先に移動し `dotnet Kodamaita.Desktop.dll`。署名・公証済みのアプリではありません。 |
+| Linux x64／ARM64 | `Kodamaita-2.0.12-linux-x64.zip` または `Kodamaita-2.0.12-linux-arm64.zip` | グラフィカルなデスクトップ環境で、CPUに合う [.NET 10.0.15以降のRuntime](https://dotnet.microsoft.com/download/dotnet/10.0) とディストリビューションのX11（WaylandではXWayland）・Fontconfigとデスクトップ用フォントを入れる。ZIPを展開し、展開先で `sh start-kodamaita.sh`。 |
 
 デスクトップ版の設定・投稿はアプリの隣の `kodamaita-data` に保存されます。更新時はこのフォルダーを残してください。
 
